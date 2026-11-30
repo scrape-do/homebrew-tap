@@ -10,23 +10,23 @@ class SdoMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.1/sdo-mcp_0.3.1_darwin_arm64.tar.gz"
-      sha256 "9c84832db25965edda36d86ac7c32e0b8ad4a534bfb28d5373d4ca71bc366097"
+      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.2/sdo-mcp_0.3.2_darwin_arm64.tar.gz"
+      sha256 "2eb78f61c6431ebd1e9abf698e5c5298cc75f9625d7ebf82a305474107b01c58"
     end
     on_intel do
-      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.1/sdo-mcp_0.3.1_darwin_amd64.tar.gz"
-      sha256 "da9a8bd615b2f40b21ebc7064483a1addeeac8a903fa3f3f6c607f7c3b20e3d4"
+      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.2/sdo-mcp_0.3.2_darwin_amd64.tar.gz"
+      sha256 "7c7147ad7e0db08ee86074eb6da0e0927eea447d81ecc3e515e09e0b7c41865e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.1/sdo-mcp_0.3.1_linux_arm64.tar.gz"
-      sha256 "26299c918372fd1c131116c66859baaf5057371b35ca70bdea19781aa633e229"
+      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.2/sdo-mcp_0.3.2_linux_arm64.tar.gz"
+      sha256 "9f3f2274004790d2da945ad9795e4fa4c69e2466fd053d48eb6fe7c67b38fc56"
     end
     on_intel do
-      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.1/sdo-mcp_0.3.1_linux_amd64.tar.gz"
-      sha256 "ec4e778410e1bf097f79a0c6c4b869179a4a5749175fa3ca2b969683cadafd4a"
+      url "https://github.com/scrape-do/sdo-mcp/releases/download/v0.3.2/sdo-mcp_0.3.2_linux_amd64.tar.gz"
+      sha256 "ba2914db22f4381bdba6f3740522ef8969f27e92d6af63a2773d3c2e736cab2c"
     end
   end
 
