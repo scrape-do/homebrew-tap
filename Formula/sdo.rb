@@ -10,23 +10,23 @@ class Sdo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.3.2/sdo_0.3.2_darwin_arm64.tar.gz"
-      sha256 "15d10768352a2ad005626b2165e39b0d20282fcd631cf29cd3241e4a11f51a11"
+      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.4.0/sdo_0.4.0_darwin_arm64.tar.gz"
+      sha256 "f55062a4fc9fba403ffbee6e14b4ddba81f622ddfb023fba28fef0531f091169"
     end
     on_intel do
-      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.3.2/sdo_0.3.2_darwin_amd64.tar.gz"
-      sha256 "acebce6a51031cceae51a796635084fdeff6ce2a4de612fc7c87845d29f2e9e4"
+      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.4.0/sdo_0.4.0_darwin_amd64.tar.gz"
+      sha256 "354628723e7378c3d8441dd5f360a93075f9df366f89550b1c16580ac337c906"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.3.2/sdo_0.3.2_linux_arm64.tar.gz"
-      sha256 "9f02a75d3f90500e77a8d05fad92b36a5597ec05adc89b3818e3dd50d4715f02"
+      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.4.0/sdo_0.4.0_linux_arm64.tar.gz"
+      sha256 "26c2fafabe9c629817b8834566d4df376a47b9959a8f74f124400fe79d5af494"
     end
     on_intel do
-      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.3.2/sdo_0.3.2_linux_amd64.tar.gz"
-      sha256 "3d4004eca3653e886f2541f0941ea0ce2792944b95e15f6fe4d58fc608fff414"
+      url "https://github.com/scrape-do/sdo-cli/releases/download/v0.4.0/sdo_0.4.0_linux_amd64.tar.gz"
+      sha256 "e93f2a77a3d832a51eadad2e6ae80f5c549f815badd22e1d167d54efa7cb8abe"
     end
   end
 
